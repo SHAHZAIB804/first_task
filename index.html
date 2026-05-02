@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layout Design</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #ffffff;
+      padding: 10px;
+    }
+
+    .container {
+      width: 100%;
+    }
+
+    .header,
+    .nav,
+    .footer,
+    .left,
+    .main,
+    .right {
+      background: #d9dde1;
+      border: 4px solid #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #333;
+      font-size: 22px;
+    }
+
+    .header {
+      height: 80px;
+      margin-bottom: 10px;
+    }
+
+    .nav {
+      height: 70px;
+      margin-bottom: 10px;
+    }
+
+    .content {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .left,
+    .right {
+      width: 20%;
+      height: 360px;
+    }
+
+    .main {
+      width: 60%;
+      height: 360px;
+    }
+
+    .footer {
+      height: 70px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .content {
+        flex-direction: column;
+      }
+
+      .left,
+      .main,
+      .right {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      Header
+    </div>
+
+    <div class="nav">
+      Navigation Menu
+    </div>
+
+    <div class="content">
+
+      <div class="left">
+        Content
+      </div>
+
+      <div class="main">
+        Main Content
+      </div>
+
+      <div class="right">
+        Content
+      </div>
+
+    </div>
+
+    <div class="footer">
+      Footer
+    </div>
+
+  </div>
+
+</body>
+</html>
